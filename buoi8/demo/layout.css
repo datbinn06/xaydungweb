@@ -1,0 +1,44 @@
+*{
+    padding: 0%;
+    box-sizing: border-box;
+    margin: 0%;
+}
+.waper{
+    margin: auto;
+    width: 980px;
+}
+.header-main{
+    height: 100px;
+    text-align: center;
+}
+.logo-main{
+    width: 287px;
+}
+.nav-main {
+    background-color: red;
+    height: 50px;
+}
+.nav-main ul li {
+    list-style: none;
+    float: left;
+    line-height: 50px;
+}
+.nav-main a{
+    text-decoration: none;
+    font-size: 15px;
+    color: white;
+    padding: 0 20px;
+}
+.nav-main a:hover{
+    text-decoration: underline;
+    background-color: black;
+    display: block;
+}
+table tr td{
+   padding: 10px;
+   line-height: 20px;
+}
+.ri td{
+    background-color: red;
+    color: white;
+}

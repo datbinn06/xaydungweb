@@ -1,0 +1,123 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+.waper{
+    width: 980px;
+    margin: auto;
+}
+.header-main{
+    height: 100px;
+    text-align: center;
+}
+.nav-main{
+    background-color: red;
+    height: 50px;
+}
+.nav-main ul li {
+    line-height: 50px;
+    float: left;
+    list-style: none;
+}
+.nav-main a {
+    text-decoration: none;
+    padding: 0 20px;
+    color: black;
+    display: block;
+}
+.nav-main a:hover{
+    text-decoration: underline;
+ background-color: aqua;
+}
+.form-main{
+    float: right;
+    padding: 10px;
+}
+.search-main{
+    height: 30px;
+    width: 200px;
+}
+.button-main{
+    height: 30px;
+    padding: 5px;
+    background-color: blue;
+    color: wheat;
+}
+.cate{
+    font-size: 20px;
+    text-align: center;
+    color: black;
+    font-weight: bold;
+   padding: 20px;
+}
+.product{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-gap: 30px;
+}
+.product-main{
+    border: 1px solid black;
+    padding: 20px;
+    text-align: center;
+}
+.pro-name a{
+    font-size: 15px;
+    text-decoration: none;
+    font-weight:   bold;
+    color: black;
+}
+.pro-name a:hover{
+    text-decoration: underline;
+}
+.pro-money a {
+    text-decoration: none;
+    font-size: 20px;
+    color: red;
+    font-weight: bold;
+}
+.pro-money span {
+    text-decoration: line-through;
+    color: rgb(116, 116, 120);
+    font-size: 17px;
+}
+.new{
+    display: grid;
+    grid-template-columns: 1fr ;
+    grid-gap: 30px;
+}
+.news{
+    border: 1px solid black;
+    padding: 20px;
+    overflow: auto;
+}
+.pro-new{
+    float: left;
+    margin: 10px ;
+}
+.title {
+    padding: 10px;
+}
+.title a {
+  font-size: 20px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+.intro {
+    padding: 5px;
+}
+.intro a{
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+}
+.footer-main{
+    height: 50px;
+    padding: 15px;
+    background-color: black;
+    color: white;
+    text-align: center;
+    
+}
+

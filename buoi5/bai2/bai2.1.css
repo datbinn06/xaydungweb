@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+p{
+   color: blue;
+   font-size: 15px;
+   text-align: left;
+}
+.datthanh{
+    height: 100px;
+    background-color: aqua;
+}
+
+.datbinn{
+    height: 100px;
+    background-color: blue;
+    text-align: center;
+}
+.nguyendat{
+    height: 200px;
+    background-color: white;
+    display: grid;
+    grid-template-columns: 1fr  1fr 1fr 1fr ;
+    grid-gap : 10px;
+    
+}
+.datt {
+    height: 200px;
+}
+.nguyendatok{
+    height: 700px;
+    background-color: black;
+    width: 200px;
+}
+

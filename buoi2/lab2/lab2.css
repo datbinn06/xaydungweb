@@ -1,0 +1,19 @@
+body{
+    text-align: center;word-spacing: 2px; letter-spacing: 1px;line-height: 25px ; font-style: italic;
+}
+h2{
+    color: white; text-shadow: 0 0 5px red;
+}
+.red{
+    color: red; 
+}
+.blue{
+    color: blue;
+}
+.green{
+    color: green;
+}
+
+.a{
+    font-weight: bold; color: red;
+}

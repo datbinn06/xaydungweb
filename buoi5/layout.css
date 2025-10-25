@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.datthanh{
+    width: 980px;
+    margin: auto;
+}
+.datbinn{
+    height: 150px;
+    background-color: red;
+
+}
+.datbin{
+    height: 200px;
+    background-color: green;
+}
+.nguyendat{
+    height: 700px;
+    background-color: rgb(129, 17, 220);
+}
+.nguyendatok{
+    background-color: black;
+    display: grid;
+    grid-template-columns: 1fr  1fr 1fr;
+    grid-gap : 10px;
+}
+.datt{
+    height: 400px;
+    background-color: brown;
+}
+.datok{
+    height: 50px;
+    background-color: yellow;
+}

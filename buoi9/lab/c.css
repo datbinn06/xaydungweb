@@ -1,0 +1,51 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.warper{
+    width: 980px;
+    margin: auto;
+}
+.nav-main{
+    background-color: red;
+    height: 50px;
+}
+.nav-main ul li {
+    float: left;
+    list-style: none;
+    line-height: 50px;
+    padding: 0 20px;
+}
+.nav-main a{
+    color: white;
+    text-decoration: none;
+}
+.input-main{
+   padding-top: 15px;
+}
+.button-main{
+    margin-right: 10%;
+    background-color: black;
+    color: white;
+}
+table tr td{
+    padding: 20px;
+    line-height: 20px; 
+    color: black;
+
+}
+.ri td{
+    color: green;
+    font-weight: bold;
+ }
+.menu{
+    float: left;
+    width: 400px;
+}
+.menu table tr td{
+    width: 360px;
+}
+.abb{
+    height: 500px;
+}

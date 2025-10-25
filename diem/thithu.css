@@ -1,0 +1,101 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+.waper{
+    width: 980px;
+    margin: auto;
+}
+.header-main{
+    height: 100px;
+    text-align: center;
+}
+.nav-main{
+    background-color: brown;
+    height: 50px;
+}
+.nav-main ul li {
+    float: left;
+    line-height: 50px;
+    list-style: none;
+}
+.nav-main a{
+    text-decoration: none;
+    color: white;
+    padding: 0 20px;
+    display: block;
+}
+.nav-main a:hover{
+    text-decoration: underline;
+    background-color: aqua;
+}
+.form-main{
+    padding: 10px;
+}
+.search-main{
+    width: 80%;
+    height: 30px;
+    margin-left: 20px;
+}
+.button-main{
+    width: 10%;
+    height: 30px;
+    background-color: blue;
+    color: white;
+    margin-left: 50px;
+}
+.product{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-gap: 30px;
+    padding-top: 10px;
+}
+.product-main{
+    border: 1px solid black;
+    padding: 20px;
+}
+.pro-name {
+    font-size: 19px;
+    padding-top: 10px;
+}
+.pro-name a{
+    color: red;
+    text-decoration: none;
+    font-weight: bold;
+}
+.pro-name a:hover{
+    text-decoration: underline;
+}
+.new{
+    display: grid;
+    grid-template-columns: 1fr ;
+    grid-gap: 30px;
+    padding-top: 10px;
+}
+.news{
+    border: 1px solid black;
+}
+.pro-new{
+    float: left;
+    margin: 20px 20px 20px 20px ;
+}
+.title{
+    font-size: 30px;
+    padding-top: 20px;
+}
+.title a{
+    color: red;
+    text-decoration: none;
+    font-weight: bold;
+}
+.intro{
+    font-size: 20px;
+}
+.footer-main{
+    height: 50px;
+    background-color: blue;
+    color: white;
+    text-align: center;
+    padding-top: 15px;
+}

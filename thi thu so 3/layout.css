@@ -1,0 +1,126 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+.warper{
+    width: 980px;
+    margin: auto;
+}
+.header-main{
+    height: 100px;
+    background-color: rgb(224, 11, 206);
+    text-align: center;
+}
+.nav-main{
+    background-color: darkmagenta;
+    height: 50px;
+}
+.nav-main ul li {
+    float: left;
+    list-style: none;
+    line-height: 50px;
+}
+.nav-main a{
+    text-decoration: none;
+    color: white;
+    padding:  0 20px;
+    display: block;
+}
+.nav-main a:hover{
+    background-color: deeppink;
+}
+.form-main{
+    float: right;
+    padding: 15px;
+}
+.search-main{
+    width: 200px;
+}
+.button-main{
+    padding: 0px 5px 0px 5px;
+    background-color: blue;
+    color: white;
+}
+.cate{
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    padding: 20px;
+    color: deeppink;
+}
+.cate-pro{
+    background-color: darkseagreen;
+    height: 1px;
+}
+.product{
+    grid-gap: 20px;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    display: grid;
+    padding-top: 20px;
+}
+.product-main{
+    border: 1px solid black;
+    text-align: center;
+    padding: 20px;
+}
+.pro-img{
+    width: 60%;
+    margin: 20px ;
+}
+.pro-name a{
+    text-decoration: none;
+    color: black;
+    font-size: 25px;
+}
+.pro-name{
+    padding-bottom: 10px;
+}
+.pro-money {
+    padding-bottom: 10px;
+}
+.pro-money a{
+    text-decoration: none;
+    font-size: 20px;
+    color: deeppink;
+}
+.pro-dat{
+    background-color: black;
+    color: white;
+    width: 150px;
+    height: 35px;
+}
+.new{
+    grid-template-columns: 1fr 1fr;
+    display: grid;
+    grid-gap: 30px;
+}
+.news{
+    border: 1px solid black;
+    padding: 10px;
+    overflow: auto;
+}
+.pro-new{
+    float: left;
+    margin: 15px 15px 40px 15px;
+}
+.title {
+    font-size: 20px;
+    padding: 15px;
+}
+.title a{
+    text-decoration: none;
+    color: red;
+}
+.intro a{
+    text-decoration: none;
+}
+.footer-main{
+    background-color: blue;
+    height: 50px;
+    color: white;
+    text-align: center;
+    padding-top: 15px;
+}
+
+
